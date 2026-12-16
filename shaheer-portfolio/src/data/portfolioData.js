@@ -10,7 +10,7 @@ export const portfolioData = {
     phone: "+971 50 405 8244",
     linkedin: "https://www.linkedin.com/in/ahammedshaheer/",
     github: "https://github.com", // Add your GitHub profile URL here
-    resumePdf: "/Ahammed_Shaheer_UI_Architect_CV.pdf", // Place your PDF in public/
+    resumePdf: "/AHAMMED_SHAHEER_UI_Architect_CV.pdf",
   },
 
   stats: [
@@ -62,11 +62,11 @@ export const portfolioData = {
       liveUrl: "https://bankfab.com",
       media: {
         type: "image",
-        src: "/images/fab-global-map-ui.png",
+        src: "/images/fab-global-map-ui.jpg",
         caption: "Global Executive Overview — Interactive Geo-Analytics & KPI Strip",
         gallery: [
           {
-            src: "/images/fab-global-map-ui.png",
+            src: "/images/fab-global-map-ui.jpg",
             caption: "Executive Landing View: Global footprint map with quick-glance Revenue, Loans, Cost, NPAT & Deposit cards",
           },
           {
@@ -74,16 +74,20 @@ export const portfolioData = {
             caption: "AI Integration Architecture: Automated ETL → Power BI → Aleria AI Natural Language Query Engine",
           },
           {
-            src: "/images/fab-kpi-light-ui.png",
+            src: "/images/fab-kpi-light-ui.jpg",
             caption: "Financial Performance Dashboard: YTD/MTD toggle with Cost/Income, RORAE, NIM, and Risk gauges",
           },
           {
-            src: "/images/fab-regional-sunburst-ui.png",
+            src: "/images/fab-regional-sunburst-ui.jpg",
             caption: "Regional Revenue Breakdown: Hierarchical sunburst visualization across UAE, MENA, Europe, Asia & Americas",
           },
           {
-            src: "/images/fab-dark-sidebar-ui.png",
+            src: "/images/fab-dark-sidebar-ui.jpg",
             caption: "CFO Navigation Layout: High-contrast dark left filter rail paired with multi-year deposit & loan analytics",
+          },
+          {
+            src: "/images/fab_aleria.png",
+            caption: "Aleria AI Natural Language Executive Query Interface",
           },
         ],
       },
