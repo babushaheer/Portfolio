@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title description">
+  <title id="title">RTA Dubai passenger sentiment analytics architecture</title>
+  <desc id="description">Passenger feedback big data flows through text mining and a sentiment engine into the MicroStrategy Embedding SDK and a custom HTML5 and JavaScript charting portal.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#709381" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0 0 9 4.5 0 9Z" fill="#83d8ad"/>
+    </marker>
+    <style>
+      .canvas{fill:#f2f5f0}.grid{opacity:.42}.title{fill:#20342a}.subtitle,.meta{fill:#65796c}.node{fill:#fff;stroke:#dbe5dc}.node-title{fill:#20342a}.node-subtitle{fill:#708276}.accent{fill:#267451}.connector{stroke:#438866}.accent-panel{fill:#e9f4eb;stroke:#c6dfcc}
+      @media(prefers-color-scheme:dark){.canvas{fill:#141d19}.grid{opacity:.6}.title{fill:#f0f5ef}.subtitle,.meta{fill:#9eb3a4}.node{fill:#1d2b24;stroke:#385243}.node-title{fill:#f0f5ef}.node-subtitle{fill:#a5b8aa}.accent{fill:#8de1b3}.connector{stroke:#83d8ad}.accent-panel{fill:#21362a;stroke:#416c4f}}
+    </style>
+  </defs>
+  <rect class="canvas" width="1200" height="520" rx="28"/>
+  <rect class="grid" width="1200" height="520" rx="28" fill="url(#grid)"/>
+  <text class="meta" x="64" y="52" font-family="Inter,Segoe UI,sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">RTA DUBAI  /  PASSENGER EXPERIENCE ANALYTICS</text>
+  <text class="title" x="64" y="91" font-family="Inter,Segoe UI,sans-serif" font-size="25" font-weight="600">Turning passenger feedback into actionable insight</text>
+  <text class="subtitle" x="64" y="119" font-family="Inter,Segoe UI,sans-serif" font-size="13">A sentiment-to-visualization flow for accessible, interactive operational analytics.</text>
+
+  <g fill="none" stroke-linecap="round" stroke-width="2">
+    <path class="connector" d="M282 260H342" marker-end="url(#arrow)"/>
+    <path class="connector" d="M566 260H626" marker-end="url(#arrow)"/>
+    <path class="connector" d="M850 260H910" marker-end="url(#arrow)"/>
+  </g>
+
+  <g font-family="Inter,Segoe UI,sans-serif" text-anchor="middle">
+    <g>
+      <rect class="node" x="58" y="164" width="224" height="192" rx="16"/>
+      <circle class="accent-panel" cx="88" cy="194" r="14"/>
+      <text class="accent" x="88" y="199" font-size="12" font-weight="700">01</text>
+      <text class="node-subtitle" x="170" y="226" font-size="10" font-weight="700" letter-spacing="1.5">INGEST</text>
+      <text class="node-title" x="170" y="264" font-size="16" font-weight="650">
+        <tspan x="170">Passenger Feedback</tspan><tspan x="170" dy="23">Big Data</tspan>
+      </text>
+      <text class="node-subtitle" x="170" y="328" font-size="11">Voice of the passenger</text>
+    </g>
+    <g>
+      <rect class="node" x="342" y="164" width="224" height="192" rx="16"/>
+      <circle class="accent-panel" cx="372" cy="194" r="14"/>
+      <text class="accent" x="372" y="199" font-size="12" font-weight="700">02</text>
+      <text class="node-subtitle" x="454" y="226" font-size="10" font-weight="700" letter-spacing="1.5">ANALYZE</text>
+      <text class="node-title" x="454" y="264" font-size="16" font-weight="650">
+        <tspan x="454">Text Mining &amp;</tspan><tspan x="454" dy="23">Sentiment Engine</tspan>
+      </text>
+      <text class="node-subtitle" x="454" y="328" font-size="11">Themes and sentiment signals</text>
+    </g>
+    <g>
+      <rect class="node" x="626" y="164" width="224" height="192" rx="16"/>
+      <circle class="accent-panel" cx="656" cy="194" r="14"/>
+      <text class="accent" x="656" y="199" font-size="12" font-weight="700">03</text>
+      <text class="node-subtitle" x="738" y="226" font-size="10" font-weight="700" letter-spacing="1.5">EMBED</text>
+      <text class="node-title" x="738" y="264" font-size="16" font-weight="650">
+        <tspan x="738">MicroStrategy</tspan><tspan x="738" dy="23">Embedding SDK</tspan>
+      </text>
+      <text class="node-subtitle" x="738" y="328" font-size="11">Analytics integration layer</text>
+    </g>
+    <g>
+      <rect class="accent-panel" x="910" y="164" width="224" height="192" rx="16"/>
+      <circle class="accent-panel" cx="940" cy="194" r="14"/>
+      <text class="accent" x="940" y="199" font-size="12" font-weight="700">04</text>
+      <text class="accent" x="1022" y="226" font-size="10" font-weight="700" letter-spacing="1.5">EXPERIENCE</text>
+      <text class="node-title" x="1022" y="264" font-size="16" font-weight="650">
+        <tspan x="1022">Custom HTML5/JS</tspan><tspan x="1022" dy="23">Charting Portal</tspan>
+      </text>
+      <text class="node-subtitle" x="1022" y="328" font-size="11">Interactive operational views</text>
+    </g>
+  </g>
+
+  <path d="M64 397H1136" stroke="#7b9985" stroke-opacity=".3"/>
+  <text class="meta" x="64" y="435" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="650" letter-spacing="1.4">FEEDBACK</text>
+  <text class="accent" x="143" y="435" font-family="Inter,Segoe UI,sans-serif" font-size="14">→</text>
+  <text class="meta" x="173" y="435" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="650" letter-spacing="1.4">SENTIMENT</text>
+  <text class="accent" x="269" y="435" font-family="Inter,Segoe UI,sans-serif" font-size="14">→</text>
+  <text class="meta" x="299" y="435" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="650" letter-spacing="1.4">EMBEDDED ANALYTICS</text>
+  <text class="accent" x="471" y="435" font-family="Inter,Segoe UI,sans-serif" font-size="14">→</text>
+  <text class="meta" x="501" y="435" font-family="Inter,Segoe UI,sans-serif" font-size="11" font-weight="650" letter-spacing="1.4">CUSTOM VISUAL EXPERIENCE</text>
+  <text class="subtitle" x="1136" y="435" text-anchor="end" font-family="Inter,Segoe UI,sans-serif" font-size="11">Illustrative solution architecture</text>
+</svg>

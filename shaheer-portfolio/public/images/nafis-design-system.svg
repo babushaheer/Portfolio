@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title description">
+  <title id="title">NAFIS design system architecture</title>
+  <desc id="description">MoHRE and NAFIS Portal Ecosystem leads to a Shared ReactJS Component Library, Accessible Design Tokens and REST APIs, and over 30 percent development efficiency with faster load times.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8f5"/>
+      <stop offset="1" stop-color="#e7f0eb"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#27775b"/>
+      <stop offset="1" stop-color="#174a39"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#71947f" stroke-opacity=".12"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="m1 1 7 4-7 4" fill="none" stroke="#43816a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+    </marker>
+    <style>
+      text { font-family: Inter, "Segoe UI", Arial, sans-serif; }
+      .eyebrow { fill: #43816a; font-size: 13px; font-weight: 700; letter-spacing: 2.4px; }
+      .heading { fill: #1c3025; font-size: 30px; font-weight: 650; }
+      .step { fill: #24382c; font-size: 20px; font-weight: 650; }
+      .sub { fill: #63766a; font-size: 14px; font-weight: 450; }
+      .node { fill: #fff; stroke: #d5e2d9; }
+      .node-accent { fill: #e6f3eb; stroke: #a9cbb5; }
+      .chip { fill: #fff; stroke: #d2e0d6; }
+      @media (prefers-color-scheme: dark) {
+        .background { fill: #17211b; }
+        .grid { opacity: .46; }
+        .eyebrow { fill: #9ac9a9; }
+        .heading, .step { fill: #edf5ef; }
+        .sub { fill: #adbbb0; }
+        .node { fill: #222f27; stroke: #3b5142; }
+        .node-accent { fill: #253d2e; stroke: #52755d; }
+        .chip { fill: #1b2921; stroke: #3a5142; }
+        .connector { stroke: #83b395; }
+      }
+    </style>
+  </defs>
+  <rect class="background" width="1200" height="700" rx="28" fill="url(#background)"/>
+  <rect class="grid" width="1200" height="700" rx="28" fill="url(#grid)"/>
+  <circle cx="1070" cy="90" r="130" fill="#79a889" opacity=".08"/>
+  <circle cx="105" cy="620" r="170" fill="#79a889" opacity=".07"/>
+
+  <text class="eyebrow" x="600" y="66" text-anchor="middle">NAFIS · DIGITAL PLATFORM ARCHITECTURE</text>
+  <text class="heading" x="600" y="111" text-anchor="middle">A shared foundation for public services</text>
+
+  <g>
+    <rect class="node" x="155" y="150" width="890" height="105" rx="18" stroke-width="1.5"/>
+    <rect x="176" y="172" width="6" height="61" rx="3" fill="url(#accent)"/>
+    <text class="eyebrow" x="205" y="188">01 / PORTAL ECOSYSTEM</text>
+    <text class="step" x="205" y="222">MoHRE &amp; NAFIS Portal Ecosystem</text>
+    <g transform="translate(825 180)">
+      <rect class="chip" width="82" height="38" rx="19"/>
+      <text class="sub" x="41" y="24" text-anchor="middle" font-weight="650">MoHRE</text>
+      <rect class="chip" x="94" width="90" height="38" rx="19"/>
+      <text class="sub" x="139" y="24" text-anchor="middle" font-weight="650">NAFIS</text>
+    </g>
+  </g>
+
+  <path class="connector" d="M600 257v37" fill="none" stroke="#43816a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect class="node-accent" x="155" y="302" width="890" height="105" rx="18" stroke-width="1.5"/>
+    <rect x="176" y="324" width="6" height="61" rx="3" fill="url(#accent)"/>
+    <text class="eyebrow" x="205" y="340">02 / REUSABLE UI LAYER</text>
+    <text class="step" x="205" y="374">Shared ReactJS Component Library</text>
+    <g transform="translate(835 330)" fill="none" stroke="#43816a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <rect x="0" y="0" width="44" height="44" rx="11"/>
+      <path d="M12 16h20M12 23h14M12 30h17"/>
+      <rect x="57" y="8" width="44" height="36" rx="9"/>
+      <path d="M68 20h22M68 27h15"/>
+      <rect x="114" y="2" width="44" height="42" rx="10"/>
+      <circle cx="136" cy="23" r="8"/>
+    </g>
+  </g>
+
+  <path class="connector" d="M600 409v37" fill="none" stroke="#43816a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect class="node" x="155" y="454" width="890" height="105" rx="18" stroke-width="1.5"/>
+    <rect x="176" y="476" width="6" height="61" rx="3" fill="url(#accent)"/>
+    <text class="eyebrow" x="205" y="492">03 / INTEGRATION &amp; ACCESSIBILITY</text>
+    <text class="step" x="205" y="526">Accessible Design Tokens &amp; REST APIs</text>
+    <g transform="translate(850 484)" fill="none" stroke="#43816a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <path d="M18 0 3 21h15l-4 22 22-27H20l4-16z"/>
+      <circle cx="82" cy="21" r="19"/>
+      <path d="M67 21h30M82 6c7 8 7 22 0 30M82 6c-7 8-7 22 0 30"/>
+      <path d="M124 12h32M124 21h32M124 30h25"/>
+    </g>
+  </g>
+
+  <path class="connector" d="M600 561v31" fill="none" stroke="#43816a" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="155" y="600" width="890" height="70" rx="18" fill="url(#accent)"/>
+    <text x="600" y="630" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">+30% Dev Efficiency · Faster Load Times</text>
+    <text x="600" y="651" text-anchor="middle" fill="#d5eadc" font-size="12" font-weight="500">Consistent experiences, reusable patterns, and performance-focused delivery</text>
+  </g>
+</svg>

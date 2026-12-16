@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, "Segoe UI", "Helvetica Neue", sans-serif;
+  color: #252a26;
+  background: #f3f4f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --page: #f3f4f0;
+  --surface: #fff;
+  --surface-soft: #f7f8f5;
+  --ink: #252a26;
+  --muted: #737a73;
+  --muted-soft: #a0a69f;
+  --line: #e8ebe5;
+  --green: #256c55;
+  --green-dark: #193e33;
+  --green-light: #eaf3ed;
+  --warm: #f4eee7;
+  --shadow: 0 24px 70px rgb(34 45 38 / 6%);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #e7ebe5;
+  background: #161a18;
+  --page: #161a18;
+  --surface: #1d2320;
+  --surface-soft: #232a26;
+  --ink: #e7ebe5;
+  --muted: #a4ada5;
+  --muted-soft: #78827a;
+  --line: #303a33;
+  --green: #93c9ae;
+  --green-dark: #c9e5d3;
+  --green-light: #293a31;
+  --warm: #3a3028;
+  --shadow: 0 24px 70px rgb(0 0 0 / 16%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 280px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+
+body {
+  margin: 0;
+  min-width: 280px;
+  background: var(--page);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+button,
+a {
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+}
+
+::selection {
+  color: #fff;
+  background: #39765f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
