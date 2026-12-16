@@ -152,7 +152,7 @@ export const portfolioData = {
       metric: "Unified Portal UI",
       category: "Enterprise Web Platform",
       confidential: false,
-      liveUrl: "https://qpost.qa",
+      liveUrl: "https://www.qatarpost.qa/",
       media: {
         type: "image",
         src: "/images/qatar-post-preview.png", // Save your Qatar Post screenshot here
